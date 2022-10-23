@@ -3,4 +3,12 @@ A public repository where I share my summaries. Please note that I'm just a begi
 
 **TABLE OF CONTENTS**
 1. Java Basics
-   - Part #1 (Hello World, Basic Syntaxes, Identifier, Access Modifier, Variable, Data Type, Declaration, Initialization and Assignment)
+   - Part #1 
+     - Hello World 
+     - Basic Syntaxes
+     - Identifier 
+     - Access Modifier
+     - Variable
+     - Data Type
+     - Declaration, Initialization and Assignment
+     - Casting
