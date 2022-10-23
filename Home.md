@@ -3,4 +3,3 @@ A public repository where I share my summaries. Please note that I'm just a begi
 
 **TABLE OF CONTENTS**
 1) Java Basic
-[TanggaNada.txt](https://github.com/arrayKev/summary_Java/files/9846803/TanggaNada.txt)
