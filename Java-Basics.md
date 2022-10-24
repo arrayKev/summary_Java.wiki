@@ -31,3 +31,5 @@ Kebiasaan programmer java dalam menggunakan identifier:
 3. Variabel juga dinamai pake camel case.
 4. Class dinamai pake pascal case. Hampir sama kek camel case, tapi huruf depannya uppercase. Misal "MyClass". Penamaan class disesuaikan dengan nama
 file dimana class itu berada. Best Practice nya memang 1 file itu 1 class, tapi nga ada larangan juga, supaya lebih terorganisir aja. 
+
+[Gaya penulisan program](https://www.anbidev.com/gaya-penulisan-program/) -> Umum
