@@ -12,6 +12,22 @@ public class MyClass {
 ```
 Package, Access Modifier, dan Method nda dikupas dulu di sini.
 
-
 ## Syntax
 Mulai dari sintaks dulu. Di java semua statement harus diakhiri dengan ";", simbol "{" dan "}" digunakan untuk membuka dan mengakhiri blok kode. Statement, method dan pemgkondisian bisa ditulis dalam blok kode. Simbol "(" dan ")" digunakan sebagai tempat kita menuliskan argumen, parameter pada sebuah fungsi atau ekspresi pada pengkondisian serta casting. 
+
+## Identifier 
+Identifier adalah nama dari sebuah variabel yang dapat digunakan untuk merujuk variabel tersebut. 
+
+Aturan penulisan identifier di Java:
+1. Identifier yang valid harus mengandung setidaknya 1 karakter [a-z], [A-Z], [0-9].
+2. Tidak mengandung simbol misal "#", ",", "@", dll.
+3. Bukan merupakan nama dari sebuah tipe data, keyword dari java atau class lain bawaan java.
+4. Tidak boleh diawali dengan angka. 
+5. Tidak boleh ada spasi pada penamaan identifier.
+
+Kebiasaan programmer java dalam menggunakan identifier:
+1. Mudah dibaca dan tidak mengandung terlalu banyak karakter, jangan pelit juga kalo kasi nama.
+2. Method dinamai sesuai dengan tugasnya (Biasanya method hanya melakukan satu tugas saja). Penamaannya dengan camel case misal "addFriend".
+3. Variabel juga dinamai pake camel case.
+4. Class dinamai pake pascal case. Hampir sama kek camel case, tapi huruf depannya uppercase. Misal "MyClass". Penamaan class disesuaikan dengan nama
+file dimana class itu berada. Best Practice nya memang 1 file itu 1 class, tapi nga ada larangan juga, supaya lebih terorganisir aja. 
