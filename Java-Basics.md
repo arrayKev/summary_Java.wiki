@@ -33,3 +33,11 @@ Kebiasaan programmer java dalam menggunakan identifier:
 file dimana class itu berada. Best Practice nya memang 1 file itu 1 class, tapi nga ada larangan juga, supaya lebih terorganisir aja. 
 
 [Gaya penulisan program](https://www.anbidev.com/gaya-penulisan-program/) -> Umum
+
+## Access Modifier
+Harusnya emang dibahas aja di awal. Access modifier digunakan untuk menspesifikasi aksesbilitas atau menentukan scope dari sebuah variabel, method, constructor, field, class, atau class. Ada 4 tipe access modifier yang tersedia di java:
+1. Private: Level aksesnya dibatasi pada class dimana ia berada. Tidak bisa diakses di luar class. Untuk menggunakannya bisa dengan menuliskan keyword "private" di awal.
+2. Default: Level aksesnya dibatasi pada package dimana ia berada. Terjadi secara bawaan, tidak membutuhkan penulisan keyword, langsung dianggap default.
+3. Protected: Bisa diakses diluar ataupun didalam package dimana ia berada. Bisa diakses dari luar package namun melalui pewarisan aja. Tidak bisa digunakan pada class. Bisa
+              digunakan pada innner class.
+4. Public: 
