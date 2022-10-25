@@ -6,10 +6,11 @@ A public repository where I share my summaries. Please note that I'm just a begi
    - Part #1 
      - Hello World 
      - Syntax
+     - Comment
      - Identifier 
      - Access Modifier
      - Variable
      - Data Type
-     - Casting
+     - Type Casting
 
 # About Java
