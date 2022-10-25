@@ -118,3 +118,18 @@ Kumpulan dari character. Merupakan tipe data non-primitif. Pembuatannya secara l
 
 ###### Helper Class
 Sekedar disinggung aja, nda bakal dibahas terlalu dalem disini. Tipe data primitif juga ada representasinya dalam bentuk class. Biasanya ini dipake kalo misalnya kita perlu beberapa fungsi tertentu yang udah dibuatin untuk memudahkan kita dalam mengolah data atau mengirim variabel sebagai argumen bagi parameter yang memerlukan objek dari tipe data primitif. 
+
+## Type Casting 
+Type casting adalah ketika kita menugaskan sebuah nilai dari tipe data numerik primitif menjadi tipe data primitif lain. Di java, terdapat 2 tipe casting:
+1. Widening Casting (otomatis) : Melakukan konversi dari tipe data dengan kapasitas yang lebih kecil menjadi tipe dengan kapasitas yang lebih besar. Misal dari integer menjadi short. (byte -> short -> char -> int -> long -> float -> double)
+2. Narrowing Casting (manual)  : Melakukan konversi dari tipe data dengan kapasitas yang lebih besar menjadi tipe dengan kapasitas yang lebih kecil. Misal dari integer menjadi long. (double -> float -> long -> int -> char -> short -> byte)
+```java
+// Widening casting
+int a = 12;
+long b = a;
+
+// Narrowing Casting
+int a = 12;
+short b = (short) a;
+```
+Jika nilai dari tipe data yang akan dikonversi melampaui kapasitas tipe data tujuan (besar -> kecil) maka nilainya tidak akan sesuai. 
