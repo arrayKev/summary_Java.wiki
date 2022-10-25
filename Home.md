@@ -21,6 +21,7 @@ A public repository where I share my summaries. Please note that I'm just a begi
    - Part #3 
      - Conditional Statements
      - If...Else
+     - Branch Prediction
      - Ternary Operator
      - Switch Case
    - Part #4 
