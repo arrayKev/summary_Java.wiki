@@ -23,6 +23,15 @@ A public repository where I share my summaries. Please note that I'm just a begi
      - If...Else
      - Ternary Operator
      - Switch Case
+   - Part #4 
+     - Method
+     - Return Type
+     - Parameter
+     - Argument
+     - Method Overloading
+     - Method Overriding (Brief)
+   - Part #5 (Extra)
+     - Scanner Class
 
 # Resource List
 - [Know more about Java here!](https://www.futurelearn.com/info/blog/what-is-java-used-for#:~:text=Developers%20use%20Java%20to%20construct,cell%20phones%2C%20and%20other%20devices.&text=Java%20is%20the%20world's%20third,which%20evaluates%20programming%20language%20popularity.)
