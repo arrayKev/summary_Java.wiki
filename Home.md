@@ -10,7 +10,6 @@ A public repository where I share my summaries. Please note that I'm just a begi
      - Access Modifier
      - Variable
      - Data Type
-     - Declaration, Initialization, and Assignment
      - Casting
 
 # About Java
