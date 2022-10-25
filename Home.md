@@ -17,11 +17,12 @@ A public repository where I share my summaries. Please note that I'm just a begi
      - Array 
      - Mathematical Operation
      - Comparison Operation
-     - Boolean Operation
+     - Logical Operation
+     - Bitwise Operation
    - Part #3 
      - Conditional Statements
-     - If, Else & If Else
      - Expression
+     - Looping 
      - Branch Prediction
      - Ternary Operator
      - Switch Case
