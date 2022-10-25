@@ -76,6 +76,12 @@ int b = 15; // Deklarasi dan inisialisasi
 b = 20; // Assignment
 ```
 
+## 'final' Keyword
+Digunakan pada variabel agar nilainya tidak dapat diubah lagi (konstan). 
+```java
+final int a; // Deklarasi
+```
+
 ## Data Type
 Tipe data adalah klasifikasi data agar compiler atau interpreter mengetahui bagaimana data akan digunakan dan direpresentasikan. Tipe data juga dapat menentukan kemungkinan operasi yang diperbolehkan terhadap suatu data serta alokasi memori. 
 ###### Klasifikasi tipe data berdasarkan beberapa faktor
@@ -148,6 +154,21 @@ String text = """
                 How are you?
                 """;
 ```
+
+###### Keyword: var
+keyword var bisa digunakan untuk sebagai pengganti tipe data. Secara otomatis variabel akan menetapkan tipe data sesuai dengan nilai yang diberikan pada variabel tersebut. Tipe data akan mengikuti nilai yang diinisialisasi, nantinya tipe data tidak bisa lagi diubah. Selain itu keyword 'var' tidak dapat digunakan pada sebuah class atau sebagai global variable. Keyword var bisa digunakan pada tipe data primitif dan non-primitif dengan syarat: 
+1. Harus diinisialisasi, Nilainya tidak boleh null.
+2. Tidak merupakan atau digunakan sebagai generic type. 
+3. Tidak digunakan dengan lambda expression.
+4. Tidak digunakan sebagai parameter sebuah method atau return type.
+
+```java
+var a = "This code is ruined!";
+var b = 132;
+var c = true;
+```
+
+[More about 'var' keyword](https://www.geeksforgeeks.org/var-keyword-in-java/)
 
 ###### Helper Class
 Sekedar disinggung aja, nda bakal dibahas terlalu dalem disini. Tipe data primitif juga ada representasinya dalam bentuk class. Biasanya ini dipake kalo misalnya kita perlu beberapa fungsi tertentu yang udah dibuatin untuk memudahkan kita dalam mengolah data atau mengirim variabel sebagai argumen bagi parameter yang memerlukan objek dari tipe data primitif. 
