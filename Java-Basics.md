@@ -1,6 +1,6 @@
 # Part #1
-## Hello World
-Program untuk mengeprint "Hello World" pada console. Ini kebiasaan banget buat mulai belajar suatu bahasa. Buat nunjukin karakteristik suatu bahasa aja seh. Tidak hanya di java kebanyakan bahasa pemrograman membutuhkan main method. Main method harus dibuat pada suatu public class dan hanya boleh ada 1 main method dalam satu file. Ada juga beberapa bahasa lain yang main methodnya bisa berdiri sendiri, tidak didalam block suatu class, disebut First-Class Function, dimana fungsi memiliki kedudukan yang sama dengan variabel lain. 
+## Hello World!
+Program untuk mengeprint "Hello World!" pada console. Ini kebiasaan banget buat mulai belajar suatu bahasa. Buat nunjukin karakteristik suatu bahasa aja seh. Tidak hanya di java kebanyakan bahasa pemrograman membutuhkan main method. Main method harus dibuat pada suatu public class dan hanya boleh ada 1 main method dalam satu file. Ada juga beberapa bahasa lain yang main methodnya bisa berdiri sendiri, tidak didalam block suatu class, disebut First-Class Function, dimana fungsi memiliki kedudukan yang sama dengan variabel lain. 
 > Main method adalah fungsi yang akan dipanggil saat program dijalankan sebagai starting point. Tidak semua bahasa pemrograman menggunakan fungsi sebagai starting point nya.
 ```java
 package MyPackage;
@@ -41,7 +41,7 @@ Aturan penulisan identifier di Java:
 4. Tidak boleh diawali dengan angka. 
 5. Tidak boleh ada spasi pada penamaan identifier.
 
-Kebiasaan programmer java dalam menggunakan identifier:
+Kebiasaan programmer java dalam membuat identifier:
 1. Mudah dibaca dan tidak mengandung terlalu banyak karakter, jangan pelit juga kalo kasi nama.
 2. Method dinamai sesuai dengan tugasnya (Biasanya method hanya melakukan satu tugas saja). Penamaannya dengan camel case misal "addFriend".
 3. Variabel juga dinamai pake camel case.
@@ -166,3 +166,5 @@ int a = 12;
 short b = (short) a;
 ```
 Jika nilai dari tipe data yang akan dikonversi melampaui kapasitas tipe data tujuan (besar -> kecil) maka nilainya tidak akan sesuai. 
+
+# Part #2
