@@ -122,10 +122,10 @@ System.out.println(Long.MIN_VALUE); // Mengeprint nilai minimum dari tipe data l
 ```
 
 ###### Tipe data character
-Merepresentasikan huruf dan simbol. Di java tipe character bisa di assign ke tipe integer karena representasinya di memori tetep numerik sesuai ASCII value. Misal "a" di memori bernilai 97 di memori. Ditulis dengan mengapit karakter dengan petik 1 (').
+Merepresentasikan huruf dan simbol. Di java tipe character bisa di assign ke tipe integer karena representasinya di memori tetep numerik sesuai ASCII value. Misal "a" di memori bernilai 97 di memori. Ditulis dengan mengapit karakter dengan petik 1 ('). Memiliki kapasitas 16-bit.
 
 ###### Boolean 
-Bernilai benar atau salah. Tulis aja "true" atau "false". Default value nya false.
+Bernilai benar atau salah. Tulis aja "true" atau "false". Default value nya false. Memiliki kapasitas 1-bit.
 
 ###### String
 Kumpulan dari character. Merupakan tipe data non-primitif. Pembuatannya secara literal dengan mengapit sekumpulan character dengan petik 2 ("). String bisa ditambahkan dengan melakukan konkatenasi menggunakan operator penjumlahan(+). Ada banyak method bawaan yang bisa digunakan, dibahas di bagian lain aja.
