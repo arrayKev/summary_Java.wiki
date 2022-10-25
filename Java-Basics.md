@@ -91,7 +91,7 @@ Tipe data adalah klasifikasi data agar compiler atau interpreter mengetahui baga
 
 > Istilahnya ada beberapa tapi intinya sama aja. Di java sendiri biasa disebut Primitive dan Non-primitive.
 
-###### Tipe data primitif dibagi lagi jadi:
+###### Klasifikasi tipe data primitif
 1) Numeric: Merepresentasikan angka
 2) Character: Merepresentasikan karakter tapi di memori tetep disimpan sebagai bilangan biner^x
               sesuai dengan ASCII value.
