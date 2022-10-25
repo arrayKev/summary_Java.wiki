@@ -61,3 +61,18 @@ int b = 15; // Deklarasi dan inisialisasi
 
 b = 20; // Assignment
 ```
+
+## Data Type
+Tipe data adalah klasifikasi data agar compiler atau interpreter mengetahui bagaimana data akan digunakan dan direpresentasikan. Tipe data juga dapat menentukan kemungkinan operasi yang diperbolehkan terhadap suatu data serta alokasi memori. 
+###### Klasifikasi tipe data berdasarkan beberapa faktor
+1. Primitive & Non-Primitive 
+   
+   Primitif atau built-in data type adalah tipe data bawaan yang terdapat pada bahasa pemrograman tertentu. Non-Primitif bisa juga reference, adalah tipe data yang didefinisikan oleh user. Bisa berisi kumpulan data Primitif. Implementasinya dalam bentuk class. 
+
+2. Atomic Type & Composite 
+
+   Atomic type adalah tipe data tunggal yang tidak bisa dibagi juga termasuk primitif. Sementara Composite type adalah tipe data yang bisa dibagi-bagi. Misal string atau array dari sebuah integer. 
+
+3. Basic (fundamental) & Generated (derived)
+
+> Istilahnya ada beberapa tapi intinya sama aja. Di java sendiri biasa disebut Primitive dan Non-primitive.
