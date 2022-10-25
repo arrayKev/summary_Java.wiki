@@ -17,6 +17,20 @@ Package dan Method nda dikupas dulu di sini.
 ## Syntax
 Mulai dari sintaks dulu. Di java semua statement harus diakhiri dengan ";", simbol "{" dan "}" digunakan untuk membuka dan mengakhiri blok kode. Statement, method dan pemgkondisian bisa ditulis dalam blok kode. Simbol "(" dan ")" digunakan sebagai tempat kita menuliskan argumen, parameter pada sebuah fungsi atau ekspresi pada pengkondisian serta casting. 
 
+## Comment 
+Kadang kita ingin menambahkan komentar atau tulisan lain pada file source code. Kita bisa menggunakan comment dengan meneyrtakan double backslash seperti ini.
+```java
+// Ini adalah comment
+```
+atau diikuti dengan simbol bintang setelah backslash dan diakhiri simbol bintang sebelum backslash untuk membuat multi line comment.
+```java
+/* 
+Ini comment baris ke-1
+Ini comment baris ke-2
+Ini comment baris ke-3
+*/
+```
+
 ## Identifier 
 Identifier adalah nama dari sebuah variabel yang dapat digunakan untuk merujuk variabel tersebut. 
 
