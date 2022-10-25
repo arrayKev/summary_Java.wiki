@@ -22,7 +22,7 @@ Identifier adalah nama dari sebuah variabel yang dapat digunakan untuk merujuk v
 
 Aturan penulisan identifier di Java:
 1. Identifier yang valid harus mengandung setidaknya 1 karakter [a-z], [A-Z], [0-9].
-2. Tidak mengandung simbol misal "#", ",", "@", dll.
+2. Tidak mengandung simbol misal "#", "%", "@", dll.
 3. Bukan merupakan nama dari sebuah tipe data, keyword dari java atau class lain bawaan java.
 4. Tidak boleh diawali dengan angka. 
 5. Tidak boleh ada spasi pada penamaan identifier.
