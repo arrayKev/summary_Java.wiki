@@ -38,8 +38,8 @@ Aturan penulisan identifier di Java:
 1. Identifier yang valid harus mengandung setidaknya 1 karakter [a-z], [A-Z], [0-9].
 2. Tidak mengandung simbol misal "#", "%", "@", dll.
 3. Bukan merupakan nama dari sebuah tipe data, keyword dari java atau class lain bawaan java.
-4. Tidak boleh diawali dengan angka. 
-5. Tidak boleh ada spasi pada penamaan identifier.
+4. Tidak boleh diawali dengan angka dan seluruhnya merupakan angka.
+5. Tidak boleh ada whitespace (spasi, enter, tab) pada penamaan identifier.
 
 Kebiasaan programmer java dalam membuat identifier:
 1. Mudah dibaca dan tidak mengandung terlalu banyak karakter, jangan pelit juga kalo kasi nama.
@@ -59,7 +59,7 @@ Harusnya emang dibahas aja di awal. Access modifier digunakan untuk menspesifika
 > Main method dan class dimana ia berada harus memiliki access modifier public agar dapat diakses oleh sistem. Pada satu file hanya boleh ada satu public class aja, boleh lebih tapi harus Inner Class. 
 
 ## Variable
-Variabel adalah tempat untuk menyimpan suatu nilai dalam memori.
+Variabel adalah tempat untuk menyimpan suatu nilai dalam memori. Variabel dapat menyimpan suatu data dengan nilai tertentu sesuai dengan tipe data yang telah dideklarasikan. Suatu variabel hanya bisa digunakan untuk menyimpan data dengan tipe yang sama.
 ###### Deklarasi 
 Membuat suatu variabel. Perintah untuk menyiapkan ruang pada memori sesuai dengan tipe yang dideklarasikan.
 ###### Insialisasi
