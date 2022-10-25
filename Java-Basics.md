@@ -76,3 +76,27 @@ Tipe data adalah klasifikasi data agar compiler atau interpreter mengetahui baga
 3. Basic (fundamental) & Generated (derived)
 
 > Istilahnya ada beberapa tapi intinya sama aja. Di java sendiri biasa disebut Primitive dan Non-primitive.
+
+###### Tipe data primitif dibagi lagi jadi:
+1) Numeric: Merepresentasikan angka
+2) Character: Merepresentasikan karakter tapi di memori tetep disimpan sebagai bilangan biner^x
+              sesuai dengan ASCII value.
+3) Boolean: Merepresentasikan nilai benar dan salah.
+
+###### Tipe data numerik
+Bisa dibagi lagi jadi integer (bilangan bulat) dan floating point (desimal/real). Memiliki default value 0 untuk integer dan 0.0 untuk floating point. Tipe data numerik ada 6 yaitu:
+1) Byte (Bilagnan bulat dengan kapasitas 8-bit)
+2) Short (Bilangan bulat dengan kapasitas 16-bit)
+3) Integer (Bilangan bulat dengan kapsaitas 32-bit)
+4) Long (Bilangan bulat dengan kapasitas 64-bit)
+5) Float (Bilangan real dengan kapasitas 32-bit, 6 sampai 7 digit desimal)
+6) Double (Bilangan real dengan kapasitas 64-bit, 15 digit desimal) 
+```java
+byte a = 127;
+short b = 32_767;
+int c = 2_147_483_647;
+long d = 9_223_372_036_854_775_807;
+float e = 20.000f;
+double f = 21.000d;
+```
+> Sebenernya kalo penulisan nilai numerik lebih dari 3 digit untuk bilangan bulat bisa langsung misal "20120". Tapi biar lebih gampang dibaca bisa ditulis "20_120".
