@@ -156,11 +156,13 @@ String text = """
 ```
 
 ###### Keyword: var
-keyword var bisa digunakan untuk sebagai pengganti tipe data. Secara otomatis variabel akan menetapkan tipe data sesuai dengan nilai yang diberikan pada variabel tersebut. Tipe data akan mengikuti nilai yang diinisialisasi, nantinya tipe data tidak bisa lagi diubah. Selain itu keyword 'var' tidak dapat digunakan pada sebuah class atau sebagai global variable. Keyword var bisa digunakan pada tipe data primitif dan non-primitif dengan syarat: 
+Keyword var bisa digunakan untuk sebagai pengganti tipe data. Secara otomatis variabel akan menetapkan tipe data sesuai dengan nilai yang diberikan pada variabel tersebut. Tipe data akan mengikuti nilai yang diinisialisasi, nantinya tipe data tidak bisa lagi diubah. Selain itu keyword 'var' tidak dapat digunakan pada sebuah class atau sebagai global variable. Keyword var bisa digunakan pada tipe data primitif dan non-primitif dengan syarat: 
 1. Harus diinisialisasi, Nilainya tidak boleh null.
 2. Tidak merupakan atau digunakan sebagai generic type. 
 3. Tidak digunakan dengan lambda expression.
 4. Tidak digunakan sebagai parameter sebuah method atau return type.
+
+> Global Variable: Variabel yang dideklarasikan di awal kode dan dapat diakses pada semua bagian program. Misal pada public class dimana main method berada.
 
 ```java
 var a = "This code is ruined!";
@@ -189,3 +191,4 @@ short b = (short) a;
 Jika nilai dari tipe data yang akan dikonversi melampaui kapasitas tipe data tujuan (besar -> kecil) maka nilainya tidak akan sesuai. 
 
 # Part #2
+## 
