@@ -40,6 +40,7 @@ Harusnya emang dibahas aja di awal. Access modifier digunakan untuk menspesifika
 2. Default: Level aksesnya dibatasi pada package dimana ia berada. Terjadi secara bawaan, tidak membutuhkan penulisan keyword, langsung dianggap default.
 3. Protected: Bisa diakses diluar ataupun didalam package dimana ia berada. Bisa diakses dari luar package namun melalui pewarisan aja. Tidak bisa digunakan pada class. Bisa digunakan pada innner class.
 4. Public: Bisa diakses di mana saja.
+> Main method dan class dimana ia berada harus memiliki access modifier public agar dapat diakses oleh sistem. Pada satu file hanya boleh ada satu public class aja, boleh lebih tapi harus Inner Class. 
 
 ## Variable
 Variabel adalah tempat untuk menyimpan suatu nilai dalam memori.
