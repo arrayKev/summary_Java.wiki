@@ -99,4 +99,8 @@ long d = 9_223_372_036_854_775_807;
 float e = 20.000f;
 double f = 21.000d;
 ```
-> Sebenernya kalo penulisan nilai numerik lebih dari 3 digit untuk bilangan bulat bisa langsung misal "20120". Tapi biar lebih gampang dibaca bisa ditulis "20_120".
+> Sebenernya kalo penulisan nilai numerik lebih dari 3 digit untuk bilangan bulat bisa langsung misal "20120". Tapi biar lebih gampang dibaca bisa ditulis "20_120". Untuk mengetahui nilai maksimum atau minimum suatu tipe data numerik kita bisa mengakses field dari helper class-nya. 
+```java
+System.out.println(Integer.MAX_VALUE); // Mengeprint nilai maksimum dari tipe data integer.
+System.out.println(Long.MIN_VALUE); // Mengeprint nilai minimum dari tipe data long.
+```
