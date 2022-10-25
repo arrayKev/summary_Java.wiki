@@ -99,8 +99,22 @@ long d = 9_223_372_036_854_775_807;
 float e = 20.000f;
 double f = 21.000d;
 ```
-> Sebenernya kalo penulisan nilai numerik lebih dari 3 digit untuk bilangan bulat bisa langsung misal "20120". Tapi biar lebih gampang dibaca bisa ditulis "20_120". Untuk mengetahui nilai maksimum atau minimum suatu tipe data numerik kita bisa mengakses field dari helper class-nya. 
+> Sebenernya kalo penulisan nilai numerik lebih dari 3 digit untuk bilangan bulat bisa langsung misal "20120". Tapi biar lebih gampang dibaca bisa ditulis "20_120". 
+
+Untuk mengetahui nilai maksimum atau minimum suatu tipe data numerik kita bisa mengakses field dari helper class-nya. 
 ```java
 System.out.println(Integer.MAX_VALUE); // Mengeprint nilai maksimum dari tipe data integer.
 System.out.println(Long.MIN_VALUE); // Mengeprint nilai minimum dari tipe data long.
 ```
+
+###### Tipe data character
+Merepresentasikan huruf dan simbol. Di java tipe character bisa di assign ke tipe integer karena representasinya di memori tetep numerik sesuai ASCII value. Misal "a" di memori bernilai 97 di memori. Ditulis dengan mengapit karakter dengan petik 1 (').
+
+###### Boolean 
+Bernilai benar atau salah. Tulis aja "true" atau "false". Default value nya false.
+
+###### String
+Kumpulan dari character. Merupakan tipe data non-primitif. Pembuatannya secara literal dengan mengapit sekumpulan character dengan petik 2 ("). String bisa ditambahkan dengan melakukan konkatenasi menggunakan operator penjumlahan(+). Ada banyak method bawaan yang bisa digunakan, dibahas di bagian lain aja.
+
+###### Helper Class
+Sekedar disinggung aja, nda bakal dibahas terlalu dalem disini. Tipe data primitif juga ada representasinya dalam bentuk class. Biasanya ini dipake kalo misalnya kita perlu beberapa fungsi tertentu yang udah dibuatin untuk memudahkan kita dalam mengolah data atau mengirim variabel sebagai argumen bagi parameter yang memerlukan objek dari tipe data primitif. 
