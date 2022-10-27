@@ -4,7 +4,7 @@ A public repository where I share my summaries. Please note that I'm just a begi
 **TABLE OF CONTENTS**
 1. Java Basics
    - Part #1 
-     - Hello World 
+     - Hello World!
      - Syntax
      - Comment
      - Identifier 
@@ -36,7 +36,7 @@ A public repository where I share my summaries. Please note that I'm just a begi
      - Recursive Function
    - Part #5 (Extra)
      - Scanner Class
-     - Every print function
+     - Every Print Function
      - Java Memory Allocation 
 
 # Resource List
