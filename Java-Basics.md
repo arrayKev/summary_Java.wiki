@@ -191,7 +191,7 @@ short b = (short) a;
 Jika nilai dari tipe data yang akan dikonversi melampaui kapasitas tipe data tujuan (besar -> kecil) maka nilainya tidak akan sesuai. 
 
 # Part #2
-## Data Structure
+## Data Structure (Brief)
 Struktur data adalah organisasi, managemen dan format penyimpanan data yang dipilih untuk mencapai efisiensi dalam pengaksesan dan modifikasi data. Lebih 
 sepesifiknya lagi struktur data adalah sebuah koleksi dari nilai data, relasi diantaranya dan fungsi atau operasi yang berlaku. Struktur data juga termasuk dalam tipe komposit atau tipe agregat yang merupakan koleksi dari sebuah tipe data atomik yang sejenis. 
 ## Array
