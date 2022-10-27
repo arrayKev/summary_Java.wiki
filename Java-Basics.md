@@ -204,6 +204,8 @@ Array dapat dibuat dengan keyword new diikuti dengan tipe data dan kapasitas arr
 ###### Index
 Kita bisa mengakses elemen pada array dengan menggunakan index. Index untuk elemen pertama dimulai dari angka 0.
 
+###### Multi Dimension Array
+
 ```java
 // Membuat array
 int[] a = {1,2,3,4,5};
@@ -224,3 +226,45 @@ Karena merupakan object array tidak bisa langsung di print dengan mengirimkan va
 > Secara pribadi aku kurang setuju dengan istilah dynamic array. Ya, karena pada dasarnya array nda bisa diubah, selain menugaskan nilai yang baru pada elemennya. Itu juga kenapa array merupakan struktur data statis. Ada struktur data lain yang memiliki karakterisitik seperti array yaitu Arraylist yang merupakan turunan dari struktur data list dan sifatnya dinamis.
 
 Object dan static/dynamic data structure nda dibahas dulu di sini.
+
+## Operators
+###### Assignment Operator 
+Operator yang digunakan untuk melakukan penugasan.
+- Assignment (=)
+- Addition Assignment (+=)
+- Subtraction Assignment (-=)
+- Multiplication Assignment (*=)
+- Division Assignment (/=)
+- Modulus Assignment (%=)
+- Bitwise AND assignment (&=)
+- Bitwise OR assignment (|=)
+- Bitwise XOR assignment (^=)
+- Bit right shift assignment (>>=)
+- Bit left shift assignment (<<=)
+
+Yang bitwise dibahas di bitwise operator.
+```java
+int a = 7;
+a = 10; 
+
+System.out.println(a += 3); // Menghasilkan 13
+```
+###### Arithmatic Operators
+Operator yang diguankan untuk melakukan operasi aritmatika sederhana. Melibatkan setidaknya 2 operand dan sebuah operator. Bisa dilakukan lebih dari satu operasi dalam sebuah perintah, aturannya sama seperti yang biasa kita pakai. Mod, pembagian, perkalian diprioritaskan lebih dulu dan kedudukannya sama, diikuti dengan penjumlahan dan pengurangan, kedudukannya sama. Jika ada lebih dari satu operator sejenis dalam satu perintah maka operasi akan dilakukan dari operator terdepan dengan kedudukan yang lebih tinggi. Operasi yang ingin diprioritaskan terlebih dulu bisa diapit dengan tanda kurung.
+- Addition (+)
+- Subtraction (-)
+- Multiplication (*)
+- Division (/)
+- Modulus (%) -> Sisa bagi
+```java
+int a = 10;
+
+System.out.println(a + 2); // Menghasilkan 12
+System.out.println(a - 2); // Menghasilkan 8
+System.out.println(a * 2); // Menghasilkan 20
+System.out.println(a / 2); // Menghasilkan 5
+System.out.println(a % 2); // Menghasilkan 0
+
+int b = 2 - 2 * (4 + 2) / 2 // Menghasilkan -4
+System.out.println(b);
+```
