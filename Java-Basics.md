@@ -268,3 +268,4 @@ System.out.println(a % 2); // Menghasilkan 0
 int b = 2 - 2 * (4 + 2) / 2 // Menghasilkan -4
 System.out.println(b);
 ```
+###### Comparison Operator
