@@ -15,11 +15,7 @@ A public repository where I share my summaries. Please note that I'm just a begi
    - Part #2 
      - Data Structure (Brief)
      - Array 
-     - Mathematical Operation
-     - Assignment Operation
-     - Comparison Operation
-     - Logical Operation
-     - Bitwise Operation
+     - Operators
    - Part #3 
      - Conditional Statements
      - Expression
