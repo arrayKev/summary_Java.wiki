@@ -36,6 +36,7 @@ A public repository where I share my summaries. Please note that I'm just a begi
      - Recursive Function
    - Part #5 (Extra)
      - Scanner Class
+     - Every print function
      - Java Memory Allocation 
 
 # Resource List
