@@ -221,6 +221,6 @@ System.out.println(Arrays.toString(a))
 ```
 Karena merupakan object array tidak bisa langsung di print dengan mengirimkan variabelnya pada fungsi .println(). Jika langsung di print maka yang akan di print justru malah alamatnya pada memori. Method .toString() milik class Arrays dapat digunakan untuk menyusun array dan mengembalikannya sebagai string. 
 
-> Secara pribadi aku kurang setuju dengan istilah dynamic array. Ya, karena pada dasarnya array nda bisa diubah, selain menugaskan nilai yang baru pada elemennya. Itu juga kenapa array merupakan struktur data statis. 
+> Secara pribadi aku kurang setuju dengan istilah dynamic array. Ya, karena pada dasarnya array nda bisa diubah, selain menugaskan nilai yang baru pada elemennya. Itu juga kenapa array merupakan struktur data statis. Ada struktur data lain yang memiliki karakterisitik seperti array yaitu Arraylist yang merupakan turunan dari struktur data list dan sifatnya dinamis.
 
 Object dan static/dynamic data structure nda dibahas dulu di sini.
