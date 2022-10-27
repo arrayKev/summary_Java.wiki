@@ -12,7 +12,7 @@ public class MyClass {
     }
 }
 ```
-Package dan Method nda dikupas dulu di sini.
+Package dan Method nda dibahas dulu di sini.
 
 ## Syntax
 Mulai dari sintaks dulu. Di java semua statement harus diakhiri dengan ";", simbol "{" dan "}" digunakan untuk membuka dan mengakhiri blok kode. Statement, method dan pemgkondisian bisa ditulis dalam blok kode. Simbol "(" dan ")" digunakan sebagai tempat kita menuliskan argumen, parameter pada sebuah fungsi atau ekspresi pada pengkondisian serta casting. 
@@ -191,4 +191,36 @@ short b = (short) a;
 Jika nilai dari tipe data yang akan dikonversi melampaui kapasitas tipe data tujuan (besar -> kecil) maka nilainya tidak akan sesuai. 
 
 # Part #2
-## 
+## Data Structure
+Struktur data adalah organisasi, managemen dan format penyimpanan data yang dipilih untuk mencapai efisiensi dalam pengaksesan dan modifikasi data. Lebih 
+sepesifiknya lagi struktur data adalah sebuah koleksi dari nilai data, relasi diantaranya dan fungsi atau operasi yang berlaku. Struktur data juga termasuk dalam tipe komposit atau tipe agregat yang merupakan koleksi dari sebuah tipe data atomik yang sejenis. 
+## Array
+Array adalah kumpulan data dengan tipe yang sama yang disimpan bersamaan pada satu variabel. Saat membuat array elemen pertama dari sebuah array akan memiliki address yang disebut Array Base Address yang merupakan lokasi array pada memori. Nantinya elemen-elemen lain pada array akan disimpan berdekatan dengan sesuai dengan tipe yang didefinisikan. Ukuran dari array tidak bisa diubah, jika ingin mengubah ukurannya kita bisa membuat array baru kemudian di assign ke variabel yang sama. Jika sudah ada nilai yang ditugaskan pada array maka kita bisa menginisialisasinya secara langsung atau menyalin nilai-nilai yang ada ke array yang baru dengan perulangan, biasanya for each loop. Array memiliki default value sesuai dengan tipe data yang didefinisikan. 
+
+> Array merupakan data struktur statis yang artinya alokasi memorinya tetap, tidak bisa dimodifikasi. Di java array merupakan object.
+
+Array dapat dibuat dengan keyword new diikuti dengan tipe data dan kapasitas array. Saat dibuat array harus diinisialisasi kapasitasnya. 
+
+###### Index
+Kita bisa mengakses elemen pada array dengan menggunakan index. Index untuk elemen pertama dimulai dari angka 0.
+
+```java
+// Membuat array
+int[] a = {1,2,3,4,5};
+int[] b = new int[5]; 
+
+// Menugaskan array baru pada sebuah variabel
+a = new int[] {1,2,3,4,5,6};
+b = new int[10];
+
+// Mengakses elemen pada array pada indeks tertentu
+System.out.println(a[5]);
+
+// Mengeprint semua elemen yang ada pada array
+System.out.println(Arrays.toString(a))
+```
+Karena merupakan object array tidak bisa langsung di print dengan mengirimkan variabelnya pada fungsi .println(). Jika langsung di print maka yang akan di print justru malah alamatnya pada memori. Method .toString() milik class Arrays dapat digunakan untuk menyusun array dan mengembalikannya sebagai string. 
+
+> Secara pribadi aku kurang setuju dengan istilah dynamic array. Ya, karena pada dasarnya array nda bisa diubah, selain menugaskan nilai yang baru pada elemennya. Itu juga kenapa array merupakan struktur data statis. 
+
+Object dan static/dynamic data structure nda dibahas dulu di sini.
