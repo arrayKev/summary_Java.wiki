@@ -269,3 +269,50 @@ int b = 2 - 2 * (4 + 2) / 2 // Menghasilkan -4
 System.out.println(b);
 ```
 ###### Comparison Operator
+Operator perbandingan adalah operator yang dapat mengembalikan nilai benar atau salah (boolean). Bernilai benar jika ekspresi juga benar dan salah jika sebaliknya. 
+- Equal to (==)
+
+Ekspresi bernilai benar jika nilai-nilai yang dibandingkan sama.
+```java
+boolean checkA = 12 == 13-1;
+System.out.println(checkA); // true
+boolean checkB = 12 == 15/3;
+System.out.println(checkB); // false
+```
+- Not equal to (!=)
+
+Ekspresi bernilai benar jika nilai-nilai yang dibandingkan berbeda.
+```java
+boolean checkA = 12 != 13-1;
+System.out.println(checkA); // false
+boolean checkB = 12 != 15/3;
+System.out.println(checkB); // true
+```
+- Greater than (>)
+
+Ekspresi bernilai benar jika nilai yang dibandingkan lebih besar daripada pembandingnya.
+```java
+System.out.println(12 > 15); // false
+System.out.println(12 > 15/3); // true
+```
+- Less than (<)
+
+Ekspresi bernilai benar jika nilai yang dibandingkan lebih kecil daripada pembandingnya.
+```java
+System.out.println(12 < 15); // true
+System.out.println(12 < 15/3); // false
+```
+- Greater than or equal to (>=)
+
+Ekspresi bernilai benar jika nilai yang dibandingkan lebih besar sama dengan pembandingnya.
+```java
+System.out.println(12 >= 12); // true
+System.out.println(12 >= 11); // false
+```
+- Less than or equal to (<=)
+
+Ekspresi bernilai benar jika nilai yang dibandingkan lebih kecil sama dengan pembandingnya.
+```java
+System.out.println(12 <= 12); // true
+System.out.println(12 <= 13); // false
+```
