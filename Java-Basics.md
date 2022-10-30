@@ -318,7 +318,8 @@ System.out.println(12 <= 13); // false
 ```
 > Biasanya operator perbandingan digunakan dalam pengkondisian, bisa secara eksplisit dengan langsung menambahkan ekspresi pada statement atau secara implisit dengan menyimpannya dalam sebuah variabel.
 ###### Logical Operator
-Operator yang digunakan untuk membandingkan 2 kondisi. Gampangannya kalo operator perbandingan itu buat membandingkan 2 ekspresi atau nilai dengan tipe tertentu, operator logika digunakan untuk membandingkan 2 nilai dengan tipe boolean. 
+Operator yang digunakan untuk menentukan kondisi berdasarkan 1 atau 2 kondisi. 
+> Bayak juga yang menyebut logical operator sebagai operator boolean karena digunakan untuk membandingkan 1 atau 2 nilai boolean dalam sebuah operasi. 
 - And (&&)
 
 Jika kedua kondisi yang dibandingkan bernilai benar maka ekspresi akan bernilai benar. 
@@ -355,4 +356,4 @@ boolean b = false;
 System.out.println(!a); // false
 System.out.println(!(a && b)) // true
 ```
-> Bayak juga yang menyebut logical operator sebagai operator boolean karena digunakan untuk membandingkan 2 nilai boolean. 
+> Operator Not juga termasuk unary karena dia hanya bekerja dengan 1 operand. Atau beberapa operasi yang disederhanakan menjadi sebuah operand.
