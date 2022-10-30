@@ -356,4 +356,4 @@ boolean b = false;
 System.out.println(!a); // false
 System.out.println(!(a && b)) // true
 ```
-> Operator Not juga termasuk unary karena dia hanya bekerja dengan 1 operand. Atau beberapa operasi yang disederhanakan menjadi sebuah operand.
+> Operator Not juga termasuk unary karena dia hanya bekerja dengan 1 operand atau beberapa operasi yang disederhanakan menjadi sebuah operand.
