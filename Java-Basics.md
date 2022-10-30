@@ -346,9 +346,11 @@ System.out.println(b || d); // false
 
 - Not (!)
 Digunakan untuk membalikkan kondisi.
+```java
 boolean a = true;
 boolean b = false;
 
 System.out.println(!a); // false
 System.out.println(!(a && b)) // true
+```
 > Bayak juga yang menyebut logical operator sebagai operator boolean karena digunakan untuk membandingkan 2 nilai boolean. 
