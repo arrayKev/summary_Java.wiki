@@ -331,6 +331,7 @@ System.out.println(a && c); // true
 System.out.println(a && b); // false
 ``` 
 - Or (||)
+
 Jika salah satu kondisi saja bernilai benar maka ekspresi akan bernilai benar. 
 
 ```java
@@ -345,6 +346,7 @@ System.out.println(b || d); // false
 ```
 
 - Not (!)
+
 Digunakan untuk membalikkan kondisi.
 ```java
 boolean a = true;
