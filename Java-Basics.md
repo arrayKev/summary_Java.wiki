@@ -316,3 +316,4 @@ Ekspresi bernilai benar jika nilai yang dibandingkan lebih kecil sama dengan pem
 System.out.println(12 <= 12); // true
 System.out.println(12 <= 13); // false
 ```
+> Biasanya operator perbandingan digunakan dalam pengkondisian, bisa secara eksplisit dengan langsung menambahkan ekspresi pada statement atau secara implisit dengan menyimpannya dalam sebuah variabel.
