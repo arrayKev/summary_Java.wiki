@@ -31,7 +31,7 @@ A public repository where I share my summaries. Please note that I'm just a begi
      - Method Overloading
      - Method Overriding (Brief)
      - Recursive Function
-   - Part #5 (Extra)
+   - Part #5
      - Scanner Class
      - Print Functions
      - Java Memory Allocation 
