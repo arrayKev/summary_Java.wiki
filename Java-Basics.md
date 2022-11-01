@@ -204,8 +204,6 @@ Array dapat dibuat dengan keyword new diikuti dengan tipe data dan kapasitas arr
 ###### Index
 Kita bisa mengakses elemen pada array dengan menggunakan index. Index untuk elemen pertama dimulai dari angka 0.
 
-###### Multi Dimension Array
-
 ```java
 // Membuat array
 int[] a = {1,2,3,4,5};
@@ -217,11 +215,33 @@ b = new int[10];
 
 // Mengakses elemen pada array pada indeks tertentu
 System.out.println(a[5]);
+a[5] = 88;
 
 // Mengeprint semua elemen yang ada pada array
 System.out.println(Arrays.toString(a))
 ```
-Karena merupakan object array tidak bisa langsung di print dengan mengirimkan variabelnya pada fungsi .println(). Jika langsung di print maka yang akan di print justru malah alamatnya pada memori. Method .toString() milik class Arrays dapat digunakan untuk menyusun array dan mengembalikannya sebagai string. 
+
+###### Multi Dimensional Array
+Array multi dimensi itu array yang elemennya adalah array, gampangannya array dalam array. Aplikasinya biasanya untuk menghitung matriks. Selain itu sama kek array biasa. 
+```java
+// Membuat array multidimensi
+int[][] a = {{1, 2}, {3, 4}, {5, 6}};
+int[][] b = new int[3][2];
+
+// Menugaskan array baru pada sebuah variabel
+a = new int[4][5];
+b = new int[][] {{1, 2}, {3, 4}, {5, 6}};
+
+// Mengakses elemen pada array pada indeks tertentu
+System.out.println(a[3][2]);
+a[3][1] = 44;
+
+// Mengeprint semua elemen yang ada pada array
+System.out.println(Arrays.toString(b)); // output -> [[I@41629346, [I@404b9385, [I@6d311334]
+System.out.println(Arrays.toString(b[2])); // output -> [5, 6]
+```
+
+Karena merupakan object array tidak bisa langsung di print dengan mengirimkan variabelnya pada fungsi .println(). Jika langsung di print maka yang akan di print justru malah alamatnya pada memori. Method .toString() milik class Arrays dapat digunakan untuk menyusun array dan mengembalikannya sebagai string. Saat kita ingin mengeprint elemen pada array kita tidak dapat langsung mengeprint variabel nya karena isinya adalah objek jadi yang di print adalah alamat dari elemen ke x pada memori. Untuk dapat mengakses nilai pada dimensi terdalam kita harus mengakses dimensi terdalamnya, tergantung banyaknya dimensi. 
 
 > Secara pribadi aku kurang setuju dengan istilah dynamic array. Ya, karena pada dasarnya array nda bisa diubah, selain menugaskan nilai yang baru pada elemennya. Itu juga kenapa array merupakan struktur data statis. Ada struktur data lain yang memiliki karakterisitik seperti array yaitu Arraylist yang merupakan turunan dari struktur data list dan sifatnya dinamis.
 
