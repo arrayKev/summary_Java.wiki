@@ -377,3 +377,28 @@ System.out.println(!a); // false
 System.out.println(!(a && b)) // true
 ```
 > Operator Not juga termasuk unary karena dia hanya bekerja dengan 1 operand atau beberapa operasi yang disederhanakan menjadi sebuah operand.
+
+###### Unary Operator 
+Unary operatior adalah operator yang hanya membutuhkan sebuah operand. 
+- Minus (-)
+Operator yang digunakan untuk mendefinisikan nilai negatif pada tipe data numerik.
+```java
+int a = -10;
+float b = 10.00f; 
+```
+- Increment (++)
+Digunakan untuk menambah nilai sebanyak 1 setiap kali statement dieksekusi. Increment bisa digunakan dengan 2 cara yaitu post-increment dan pre-increment. Post-increment akan mempertahankan nilai aslinya sampai pada saat statement dieksekusi dan melakukan increment sebelum statement selanjutnya dieksekusi. Sementara
+pre-increment akan langsung melakukan increment dan mengganti nilainya saat itu juga saat statement dieksekusi.
+```java
+var a = 10;
+System.out.println(a++); // Menghasilkan 10
+System.out.println(++a); // Menghasilkan 12
+```
+- Decrement (--)
+Digunakan untuk mengurangi nilai sebanyak 1 setiap kali statement dieksekusi. Sama seperti increment, decrement juga bisa post-decrement dan pre-decrement.
+```java
+var a = 10;
+System.out.println(a--); // Menghasilkan 10
+System.out.println(--a); // Menghasilkan 8
+```
+- Complement (~)
