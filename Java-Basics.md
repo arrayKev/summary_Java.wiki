@@ -379,7 +379,7 @@ System.out.println(!(a && b)) // true
 > Operator Not juga termasuk unary karena dia hanya bekerja dengan 1 operand atau beberapa operasi yang disederhanakan menjadi sebuah operand.
 
 ###### Unary Operator 
-Unary operatior adalah operator yang hanya membutuhkan sebuah operand. 
+Unary operator adalah operator yang hanya membutuhkan sebuah operand. 
 - Minus (-)
 Operator yang digunakan untuk mendefinisikan nilai negatif pada tipe data numerik.
 ```java
@@ -401,4 +401,7 @@ var a = 10;
 System.out.println(a--); // Menghasilkan 10
 System.out.println(--a); // Menghasilkan 8
 ```
-- Complement (~)
+
+###### Bitwise Operator / Binary Operator
+Bitwise operator digunakan untuk memanipulasi nilai dari sebuah variabel dalam skala bit.
+- Bitwise OR (|)
